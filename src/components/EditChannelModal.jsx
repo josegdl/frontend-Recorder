@@ -26,8 +26,8 @@ const DEFAULT_STORAGE_PATHS = [
 ];
 
 const GENERAL_STORAGE_PATHS = [
-  "/GrabacionesTVS",
-  "/Peticiones2",
+  "\\\\SERVERCON04\\GrabacionesTVS",
+  "\\\\99.90.150.63\\Peticiones2",
 ];
 
 export default function EditChannelModal({ channel, role, isOpen, onClose, onUpdated, onDeleted }) {
